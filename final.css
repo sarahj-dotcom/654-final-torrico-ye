@@ -1,0 +1,230 @@
+/*#indexheader {
+    text-align: center;
+    color:rgb(14, 49, 21)
+    font: 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Rubik+Storm&display=swap" rel="stylesheet">
+  }
+
+#footer {
+  width: 100%;
+  text-align: center;
+  border-radius: 5%;
+  clear: left;
+  color: black;
+}
+
+#contents,
+#centerbody {
+  margin: 10%;
+  float: left;
+}
+
+#contents {
+  padding-left: 10%;
+  width: 20%;
+  height: 180px;
+}
+
+#centerbody {
+  border: 2px outset blue;
+  text-align: center;
+  width: 70%;
+  height: 180%;
+}
+
+.centerred {
+  text-align: center;
+  color: red
+}
+
+
+
+<!--.myDiv {
+  background-color: rgb(146, 143, 37);
+  text-align: center;
+} -->
+
+body {
+  background-color: antiquewhite;
+}
+
+#pagetitle {
+    text-align: center;
+    color:rgb(14, 49, 21)
+}
+*/
+/* ==========================================================================
+   Base & Reset Styles
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background-color: antiquewhite;
+  color:rgb(14, 49, 21)
+}
+
+
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color:rgb(14, 49, 21);
+  background-color: antiquewhite;
+}
+
+/* ==========================================================================
+   Top Navigation Bar (Sticky Header)
+   ========================================================================== */
+.top-nav-bar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  z-index: 1000; /* Keeps the bar above other page elements */
+  color:rgb(14, 49, 21)
+}
+
+.nav-container {
+  /* max-width: 1100px;
+  margin: 0 auto; */
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  color:rgb(14, 49, 21)
+}
+
+/* Brand/Logo Link */
+.nav-logo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-decoration: none;
+  color:rgb(14, 49, 21);
+  letter-spacing: -0.5px;
+}
+
+.nav-logo:hover {
+  color:rgb(14, 49, 21);
+}
+
+/* Navigation Links List */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  color:rgb(14, 49, 21);
+}
+
+.nav-links a {
+  text-decoration: none;
+  color:rgb(14, 49, 21);
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #111111;
+  background-color: #f0f0f0;
+}
+
+/* Highlight the current active page */
+.nav-links a.active {
+  color:rgb(14, 49, 21);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Main Content Layout
+   ========================================================================== */
+#main-content {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+  color:rgb(14, 49, 21);
+}
+#main-cotent p{
+  margin-bottom:10px;
+}
+
+.hero-section {
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+  border-bottom: 1px solid #eeeeee;
+  margin-bottom: 2rem;
+  color:rgb(14, 49, 21)
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+  letter-spacing: -1px;
+  margin-bottom: 0.5rem;
+  color: rgb(14, 49, 21);
+}
+
+.hero-section .tagline {
+  font-size: 1.2rem;
+  color:rgb(14, 49, 21);
+  font-style: italic;
+}
+
+.content-overview h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color:rgb(14, 49, 21);
+}
+
+.content-list {
+  list-style-type: square;
+  padding-left: 1.5rem;
+  color:rgb(14, 49, 21);
+}
+
+.content-list li {
+  margin-bottom: 0.5rem;
+  color:rgb(14, 49, 21);
+}
+
+.content-list a {
+  color:rgb(14, 49, 21);
+  text-decoration: none;
+}
+
+.content-list a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: #888888;
+  font-size: 0.85rem;
+  border-top: 1px solid #eeeeee;
+  margin-top: 4rem;
+}
+
+/* ==========================================================================
+   Mobile Responsive Adjustment
+   ========================================================================== */
+@media (max-width: 600px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+  }
+  
+  .nav-links {
+    gap: 0.75rem;
+  }
+}
