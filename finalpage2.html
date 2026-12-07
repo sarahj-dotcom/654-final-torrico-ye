@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Art Quiz | ArtLens</title>
+  <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+  <!-- menu at the top -->
+  <header>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="finalpage1.html">Looking Guide</a> |
+      <a href="finalpage2.html" class="current-page">Art Quiz</a> |
+      Artwork Explorer | About &amp; Resources
+    </nav>
+    <h1>Art Quiz</h1>
+    <p>Look closely at each painting and choose an answer.</p>
+  </header>
+
+  <main>
+
+    <!-- first painting -->
+    <div class="quiz-question">
+      <h2>Wheat Field with Cypresses</h2>
+      <p>Vincent van Gogh · 1889 · <a href="https://www.metmuseum.org/art/collection/search/436535">The Met</a></p>
+      <img src="images/wheat-field-with-cypresses.jpg" alt="A golden wheat field stretches across the canvas. Tall, dark cypresses reach into the sky on the right.">
+      <h3>Which part of the painting rises above the horizontal lines of the field?</h3>
+      <button onclick="checkAnswer('answer-1', true, 'The dark trees rise above the field and draw your eye upward.')">The dark cypresses</button>
+      <button onclick="checkAnswer('answer-1', false, 'Look on the right for a shape that stretches up toward the sky.')">The golden wheat field</button>
+      <p class="quiz-feedback" id="answer-1"></p>
+    </div>
+
+    <!-- second painting -->
+    <div class="quiz-question">
+      <h2>Self-Portrait with a Straw Hat</h2>
+      <p>Vincent van Gogh · 1887 · <a href="https://www.metmuseum.org/art/collection/search/436532">The Met</a></p>
+      <img class="quiz-portrait" src="images/self-portrait-straw-hat.jpg" alt="Van Gogh wears a pale yellow hat and a blue jacket, painted with short, visible brushstrokes.">
+      <h3>What color stands out most on Van Gogh’s hat?</h3>
+      <button onclick="checkAnswer('answer-2', false, 'Look at the hat above his face and compare it with the jacket.')">Blue</button>
+      <button onclick="checkAnswer('answer-2', true, 'Pale yellow strokes give the straw hat its color.')">Yellow</button>
+      <p class="quiz-feedback" id="answer-2"></p>
+    </div>
+
+    <!-- third painting -->
+    <div class="quiz-question">
+      <h2>Venice, from the Porch of Madonna della Salute</h2>
+      <p>Joseph Mallord William Turner · ca. 1835 · <a href="https://www.metmuseum.org/art/collection/search/437853">The Met</a></p>
+      <img src="images/venice-madonna-della-salute.jpg" alt="Venetian buildings line a lagoon, with soft reflections of the buildings on the water below.">
+      <h3>Where do you see the buildings reflected?</h3>
+      <button onclick="checkAnswer('answer-3', true, 'The pale shapes below the buildings are their reflections in the lagoon.')">In the water</button>
+      <button onclick="checkAnswer('answer-3', false, 'Look below the buildings where they meet the lagoon.')">In the sky</button>
+      <p class="quiz-feedback" id="answer-3"></p>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Torrico, Ye. All rights reserved.</p>
+  </footer>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
