@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artwork Explorer | ArtLens</title>
+  <link rel="stylesheet" href="quiz.css">
+  <style>
+    .artwork-choices {
+      border: 1px solid #b9a98c;
+      padding: 12px;
+    }
+
+    #artwork-result {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="finalpage1.html">Looking Guide</a> |
+      <a href="finalpage2.html">Art Quiz</a> |
+      <a href="finalpage3.html" class="current-page">Artwork Explorer</a> |
+      About &amp; Resources
+    </nav>
+    <h1>Artwork Explorer</h1>
+    <p>Explore three paintings from The Met collection.</p>
+  </header>
+
+  <main>
+    <p>Choose a painting</p>
+    <div class="artwork-choices">
+      <button onclick="loadArtwork(436535)">Wheat Field with Cypresses</button>
+      <button onclick="loadArtwork(436532)">Self-Portrait with a Straw Hat</button>
+      <button onclick="loadArtwork(437853)">Venice</button>
+    </div>
+
+    <p id="artwork-status"></p>
+
+    <div id="artwork-result">
+      <h2 id="artwork-title">Painting details</h2>
+      <p id="artwork-details"></p>
+      <img id="artwork-image" src="images/wheat-field-with-cypresses.jpg" alt="">
+      <p>What catches your eye first? Look for a color, shape, or detail that draws you in.</p>
+      <p><a id="artwork-link">See the artwork at The Met</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Torrico, Ye. All rights reserved.</p>
+  </footer>
+
+  <script src="explorer.js"></script>
+</body>
+</html>
