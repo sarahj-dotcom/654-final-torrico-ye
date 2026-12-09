@@ -1,63 +1,4 @@
-/*#indexheader {
-    text-align: center;
-    color:rgb(14, 49, 21)
-    font: 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Rubik+Storm&display=swap" rel="stylesheet">
-  }
 
-#footer {
-  width: 100%;
-  text-align: center;
-  border-radius: 5%;
-  clear: left;
-  color: black;
-}
-
-#contents,
-#centerbody {
-  margin: 10%;
-  float: left;
-}
-
-#contents {
-  padding-left: 10%;
-  width: 20%;
-  height: 180px;
-}
-
-#centerbody {
-  border: 2px outset blue;
-  text-align: center;
-  width: 70%;
-  height: 180%;
-}
-
-.centerred {
-  text-align: center;
-  color: red
-}
-
-
-
-<!--.myDiv {
-  background-color: rgb(146, 143, 37);
-  text-align: center;
-} -->
-
-body {
-  background-color: antiquewhite;
-}
-
-#pagetitle {
-    text-align: center;
-    color:rgb(14, 49, 21)
-}
-*/
-/* ==========================================================================
-   Base & Reset Styles
-   ========================================================================== */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -65,8 +6,6 @@ body {
   background-color: antiquewhite;
   color:rgb(14, 49, 21)
 }
-/* move the line breaks from html to css, so that the html is cleaner and easier to read
-*/
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -75,9 +14,6 @@ body {
   background-color: antiquewhite;
 }
 
-/* ==========================================================================
-   Top Navigation Bar (Sticky Header)
-   ========================================================================== */
 .top-nav-bar {
   position: sticky;
   top: 0;
@@ -85,13 +21,11 @@ body {
   background-color: #ffffff;
   border-bottom: 1px solid #e0e0e0;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
-  z-index: 1000; /* Keeps the bar above other page elements */
+  z-index: 1000; 
   color:rgb(14, 49, 21)
 }
 
 .nav-container {
-  /* max-width: 1100px;
-  margin: 0 auto; */
   padding: 0.75rem 1.5rem;
   display: flex;
   justify-content:center;
@@ -99,7 +33,7 @@ body {
   color:rgb(14, 49, 21)
 }
 
-/* Brand/Logo Link */
+
 .nav-logo {
   font-size: 1.35rem;
   font-weight: 700;
@@ -112,7 +46,6 @@ body {
   color:rgb(14, 49, 21);
 }
 
-/* Navigation Links List */
 .nav-links {
   list-style: none;
   display: flex;
@@ -137,15 +70,12 @@ body {
   background-color: #f0f0f0;
 }
 
-/* Highlight the current active page */
+/*this highlights the active page in the navigation bar*/
 .nav-links a.active {
   color:rgb(14, 49, 21);
   font-weight: 600;
 }
 
-/* ==========================================================================
-   Main Content Layout
-   ========================================================================== */
 #main-content {
   max-width: 900px;
   margin: 2.5rem auto;
@@ -155,8 +85,14 @@ body {
 #main-cotent p{
   margin-bottom:10px;
 }
-p + h4 { 
-  margin-top: 2em; }
+p + h4, p + h3, p + h2{ 
+  margin-top: 2rem; 
+  margin-bottom: 0.5rem; 
+}
+ 
+ul { 
+  margin: 0.5rem 0 1rem 1.5rem;          
+}
 
 .hero-section {
   text-align: center;
@@ -231,3 +167,11 @@ p + h4 {
     gap: 0.75rem;
   }
 }
+.artwork-choices {
+      border: 1px solid #b9a98c;
+      padding: 12px;
+    }
+
+    #artwork-result {
+      display: none;
+    }

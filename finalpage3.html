@@ -6,27 +6,30 @@
   <title>Artwork Explorer | ArtLens</title>
   <link rel="stylesheet" href="quiz.css">
   <style>
-    .artwork-choices {
+    
+    .artwork-choices { 
       border: 1px solid #b9a98c;
       padding: 12px;
-    }
+    } -->
 
-    #artwork-result {
+    #artwork-result { 
       display: none;
     }
+    
   </style>
 </head>
 <body>
   <header>
     <nav>
+      <ul class="nav-links">
       <a href="index.html">Home</a> |
       <a href="finalpage1.html">Looking Guide</a> |
       <a href="finalpage2.html">Art Quiz</a> |
-      <a href="finalpage3.html" class="current-page">Artwork Explorer</a> |
-      About &amp; Resources
+      <a href="finalpage3.html" class="active">Artwork Explorer</a> |
+      </ul>
     </nav>
     <h1>Artwork Explorer</h1>
-    <p>Explore three paintings from The Met collection.</p>
+    <p class="tagline">Explore three paintings from The Met collection.</p>
   </header>
 
   <main>
@@ -42,14 +45,14 @@
     <div id="artwork-result">
       <h2 id="artwork-title">Painting details</h2>
       <p id="artwork-details"></p>
-      <img id="artwork-image" src="images/wheat-field-with-cypresses.jpg" alt="">
+      <img id="artwork-image" src="images/wheat-field-with-cypresses.jpg" alt="A golden wheat field stretches across the canvas. Tall, dark cypresses reach into the sky on the right.">
       <p>What catches your eye first? Look for a color, shape, or detail that draws you in.</p>
       <p><a id="artwork-link">See the artwork at The Met</a></p>
     </div>
   </main>
 
   <footer>
-    <p>&copy; 2026 Torrico, Ye. All rights reserved.</p>
+    <p><small>&copy; 2026 Torrico, Ye. All rights reserved.</small></p>
   </footer>
 
   <script src="explorer.js"></script>
